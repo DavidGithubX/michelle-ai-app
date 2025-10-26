@@ -1,0 +1,54 @@
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+env/
+ENV/
+.venv/
+.ENV/
+
+# Archivos de configuración local
+*.env
+*.ini
+*.cfg
+*.toml
+
+# Archivos temporales o de logs
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Archivos de salida
+*.out
+*.pyc
+
+# Configuración del sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de Jupyter y Google Colab
+.ipynb_checkpoints/
+*.ipynb
+*.ipynb.json
+
+# Archivos de compilación o binarios
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Archivos de pruebas y reportes
+.coverage
+.tox/
+pytest_cache/
+htmlcov/
+
+# Archivos ocultos o del IDE
+.idea/
+.vscode/
+*.code-workspace
